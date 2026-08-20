@@ -89,6 +89,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:type", content: "website" },
       { property: "og:locale", content: "es_MX" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "facebook-domain-verification", content: "t7n95ighxxegjt1x3gl4cxqyfhfii8" },
+      
     ],
     links: [
       {
